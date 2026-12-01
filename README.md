@@ -8,9 +8,9 @@ Grab the patches from the [latest release](https://github.com/Pat227-spc/stafy-p
 
 | Game | Patch file | Japanese ROM needed |
 |---|---|---|
-| Starfy 1 (v1.0.5) | `Starfy.1.Eng.v1.0.5.bps` | Densetsu no Stafy (Japan) |
-| Starfy 2 (v1.0.0) | `Starfy.2.Eng.v1.0.0.bps` | Densetsu no Stafy 2 (Japan) |
-| Starfy 3 (v1.0.6) | `Starfy.3.Eng.v1.0.6.bps` | Densetsu no Stafy 3 (Japan) (Rev 1) |
+| Starfy 1 (v1.0.6) | `Starfy.1.Eng.v1.0.6.bps` | Densetsu no Stafy (Japan) |
+| Starfy 2 (v1.0.1) | `Starfy.2.Eng.v1.0.1.bps` | Densetsu no Stafy 2 (Japan) |
+| Starfy 3 (v1.0.7) | `Starfy.3.Eng.v1.0.7.bps` | Densetsu no Stafy 3 (Japan) (Rev 1) |
 
 How to patch:
 
@@ -19,7 +19,7 @@ How to patch:
 3. Pick your clean Japanese ROM, then the patch.
 4. Apply and play the patched ROM in your emulator or flashcart.
 
-It should also work on flash carts like the EZ-Flash. Starfy 2 v1.0.0 is a 16 MB ROM, the same size as the Japanese cartridge (earlier versions were 32 MB), so it can load on a **Supercard SD**. It has been confirmed to boot and save on a Supercard. On a Supercard, leave the patcher's restart and save-states (real-time save) options off, and use the game's normal save. Those two options white-screen Starfy 2, and they do the same on the original Japanese ROM.
+It should also work on flash carts like the EZ-Flash. Starfy 2 v1.0.1 is a 16 MB ROM, the same size as the Japanese cartridge (earlier versions were 32 MB), so it can load on a **Supercard SD**. It has been confirmed to boot and save on a Supercard. On a Supercard, leave the patcher's restart and save-states (real-time save) options off, and use the game's normal save. Those two options white-screen Starfy 2, and they do the same on the original Japanese ROM.
 
 **Starfy 2 save warning:** v0.9.9 and later use a 16 MB ROM layout that is different from earlier versions. Updating from v0.9.8 or earlier could corrupt or break save data. Please back up your `.sav` file before you update. If you'd rather not risk your save, you can stay on v0.9.8, which is still on the [releases page](https://github.com/Pat227-spc/stafy-patches/releases). Saves from v0.9.9 should carry over.
 
@@ -98,19 +98,19 @@ MD5: Starfy 1 `06ed08799b2f163076fe9fc0cfe65a4c`, STT v1.1 `43c29e64c16e26f3f0da
 
 | Patch file | SHA-256 | SHA1 |
 |---|---|---|
-| Starfy.1.Eng.v1.0.5.bps | 72d2ef85b0c6c5cdb2284cd6c7f779971fd2948918620a5216175dcf8e1e1f28 | cb53a981ac9d31dd1ae6d3b25efe7d662a9a3a9b |
-| Starfy.1.Eng.v1.0.5.STT.v1.1.base.bps | ea12dc5957a90966e032d9a8cb03a20403facc3a8900ee821c4fa0d9dd8f179e | 43b940840f7f5d61efe6da93b3c81be769e28a86 |
-| Starfy.2.Eng.v1.0.0.bps | 2cdc8c8e65de91d5c8cdeab803f4b49431ddf145bfc827d009006a1c9a3f6f4f | f4d077b8e08b0906b27da779a7e68a4803a2ebdb |
-| Starfy.3.Eng.v1.0.6.bps | d7e1d5503bdf70f364be9167bae8869f51cde91f889e80386d58d19d41bf984e | c37327256b5f4324060f5d477be108c8787abfd2 |
-| Starfy.3.Eng.v1.0.6.Dimedime.v1.0.base.bps | ff43b0aa4826b21fdb0efdc6dc7ecc48534bf56823bd4a74e4af63f84f327740 | c725653a9cf338bc597dd44d5845e7bd08c005e7 |
+| Starfy.1.Eng.v1.0.6.bps | d8f6af6dbbac721065784dd07ff3d98fdc114757d5d818bb58ddba2044463d07 | 86729b7b27e8f748e180dd7754d4d4eac9132aa1 |
+| Starfy.1.Eng.v1.0.6.STT.v1.1.base.bps | 44a20c56ea94bb913693d47163ad11b8f937ebc4292c8de2f25cf3d5959c8e5a | a33c3cb27a8e33e06dc214ff8bcdb09ea4383212 |
+| Starfy.2.Eng.v1.0.1.bps | d4b0ed33d5ad738b8a47e5ae9ac093fbe5d184d5020de8e6285a856d84dc2449 | 27c0b79573bd203e7391cb4006cf5ed44eb26778 |
+| Starfy.3.Eng.v1.0.7.bps | e6f90083a8ced5a5ae477700a41bcfc263e2d7370e4feb374bb86da6e5222cb6 | 729e69cfce039c2f37444864dce2bd46e8f531d5 |
+| Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps | 11e57bb0a0e3ccd3d4f00938ce420685c42704705af38b2b695c990a9c088df2 | 1c5ef5e4bb4e60eee4d0e7bb8a1be9d31d78ef8c |
 
 **Patched results**
 
 | Game | CRC32 | SHA1 |
 |---|---|---|
-| Starfy 1 Eng v1.0.5 | DF1DD33F | d7de1527283d352a45fc642991515118cead7eaf |
-| Starfy 2 Eng v1.0.0 (16 MiB) | B6EEB773 | fc4086e23b509d8c6eb40f83d366c92daf52c085 |
-| Starfy 3 Eng v1.0.6 | 2C4D7A8C | 67336a6722a8f28f62b41bdd4b446e72b3392eb5 |
+| Starfy 1 Eng v1.0.6 | 5EDB330F | d6ee3d5ab670a313e6b666b68c631c0191107db2 |
+| Starfy 2 Eng v1.0.1 (16 MiB) | F68A1DD1 | 8e31db9254ee8ef8ae2144047c4eddf9334d6475 |
+| Starfy 3 Eng v1.0.7 | 66DCCDA8 | 704b92b371e68e2e213f59f45fed41af9780772c |
 
 </details>
 
