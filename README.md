@@ -9,7 +9,7 @@ Grab the patches from the [latest release](https://github.com/Pat227-spc/stafy-p
 | Game | Patch file | Japanese ROM needed |
 |---|---|---|
 | Starfy 1 (v1.0.6) | `Starfy.1.Eng.v1.0.6.bps` | Densetsu no Stafy (Japan) |
-| Starfy 2 (v1.0.1) | `Starfy.2.Eng.v1.0.1.bps` | Densetsu no Stafy 2 (Japan) |
+| Starfy 2 (v1.0.2) | `Starfy.2.Eng.v1.0.2.bps` | Densetsu no Stafy 2 (Japan) |
 | Starfy 3 (v1.0.7) | `Starfy.3.Eng.v1.0.7.bps` | Densetsu no Stafy 3 (Japan) (Rev 1) |
 
 How to patch:
@@ -19,7 +19,7 @@ How to patch:
 3. Pick your clean Japanese ROM, then the patch.
 4. Apply and play the patched ROM in your emulator or flashcart.
 
-It should also work on flash carts like the EZ-Flash. Starfy 2 v1.0.1 is a 16 MB ROM, the same size as the Japanese cartridge (earlier versions were 32 MB), so it can load on a **Supercard SD**. It has been confirmed to boot and save on a Supercard. On a Supercard, leave the patcher's restart and save-states (real-time save) options off, and use the game's normal save. Those two options white-screen Starfy 2, and they do the same on the original Japanese ROM.
+It should also work on flash carts like the EZ-Flash. Starfy 2 v1.0.2 is a 16 MB ROM, the same size as the Japanese cartridge (earlier versions were 32 MB), so it can load on a **Supercard SD**. It has been confirmed to boot and save on a Supercard. On a Supercard, leave the patcher's restart and save-states (real-time save) options off, and use the game's normal save. Those two options white-screen Starfy 2, and they do the same on the original Japanese ROM.
 
 **Starfy 2 save warning:** v0.9.9 and later use a 16 MB ROM layout that is different from earlier versions. Updating from v0.9.8 or earlier could corrupt or break save data. Please back up your `.sav` file before you update. If you'd rather not risk your save, you can stay on v0.9.8, which is still on the [releases page](https://github.com/Pat227-spc/stafy-patches/releases). Saves from v0.9.9 should carry over.
 
@@ -46,7 +46,7 @@ Every credit below links to the creator's original release and says where we got
 - **Normmatt** – helped with the Starfy 2 VWF (see above), and did the original Starfy 1 VWF and text insertion work (2012 or earlier, per the [Starfy Wiki](https://starfywiki.org/wiki/Fan_translations_of_The_Legendary_Starfy_series)). Original Starfy 1 project: [Normmatt/Densetsu-no-Stafy-GBA-Translation](https://github.com/Normmatt/Densetsu-no-Stafy-GBA-Translation) on GitHub (2014-08-11 to 2019-02-14).
 - **taserak** – English pixel title logos for the Starfy 1, 2 and 3 title screens ([PR #6](https://github.com/Pat227-spc/stafy-patches/pull/6), [github.com/taserak](https://github.com/taserak), 2026).
 - Earlier English Starfy 2 logo concept by **EASTWOOD2002** ([LaunchBox forums](https://forums.launchbox-app.com/topic/70667-more-cleaned-up-media/page/17/#comment-441299), 2023).
-- **Thanks:** Giantbomb64 for bug hunting: reported the World 2-1 crash in [issue #1](https://github.com/Pat227-spc/stafy-patches/issues/1) (2026-10-30). KaroNiko — SuperCard testing and white-screen reports (Starfy 2). u/ComicGamerDragon for suggesting the English Starfy 2 title logo.
+- **Thanks:** Giantbomb64 for bug hunting: reported the World 2-1 crash in [issue #1](https://github.com/Pat227-spc/stafy-patches/issues/1) (2026-10-30). KaroNiko — SuperCard testing and white-screen reports (Starfy 2). u/ComicGamerDragon for suggesting the English Starfy 2 title logo. Thanks to the player who reported the post-game Treasure Perfect screen in [issue #7](https://github.com/Pat227-spc/stafy-patches/issues/7).
 - More on the fan translations: [Starfy Wiki](https://www.starfywiki.org/wiki/Fan_translation)
 
 Tools: armips (Kingcom and contributors), Floating IPS (Alcaro and contributors), Atlas (Klarth), LZSS (CUE), Normmatt's VWF/text insertion tool, mGBA (endrift), NanoBoyAdvance (fleroviux), VisualBoyAdvance-M, Wine, Python, NumPy, SciPy and Pillow. Full contributor lists are in [stafy-source](https://github.com/Pat227-spc/stafy-source).
@@ -100,7 +100,7 @@ MD5: Starfy 1 `06ed08799b2f163076fe9fc0cfe65a4c`, STT v1.1 `43c29e64c16e26f3f0da
 |---|---|---|
 | Starfy.1.Eng.v1.0.6.bps | d8f6af6dbbac721065784dd07ff3d98fdc114757d5d818bb58ddba2044463d07 | 86729b7b27e8f748e180dd7754d4d4eac9132aa1 |
 | Starfy.1.Eng.v1.0.6.STT.v1.1.base.bps | 44a20c56ea94bb913693d47163ad11b8f937ebc4292c8de2f25cf3d5959c8e5a | a33c3cb27a8e33e06dc214ff8bcdb09ea4383212 |
-| Starfy.2.Eng.v1.0.1.bps | d4b0ed33d5ad738b8a47e5ae9ac093fbe5d184d5020de8e6285a856d84dc2449 | 27c0b79573bd203e7391cb4006cf5ed44eb26778 |
+| Starfy.2.Eng.v1.0.2.bps | 102dc5c024ff493614a0074aa9ccdb44505542008811649f4c5d2b58ca0d156f | 89122652fd1f23129692f136bb5899bfba2a8d20 |
 | Starfy.3.Eng.v1.0.7.bps | e6f90083a8ced5a5ae477700a41bcfc263e2d7370e4feb374bb86da6e5222cb6 | 729e69cfce039c2f37444864dce2bd46e8f531d5 |
 | Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps | 11e57bb0a0e3ccd3d4f00938ce420685c42704705af38b2b695c990a9c088df2 | 1c5ef5e4bb4e60eee4d0e7bb8a1be9d31d78ef8c |
 
@@ -109,7 +109,7 @@ MD5: Starfy 1 `06ed08799b2f163076fe9fc0cfe65a4c`, STT v1.1 `43c29e64c16e26f3f0da
 | Game | CRC32 | SHA1 |
 |---|---|---|
 | Starfy 1 Eng v1.0.6 | 5EDB330F | d6ee3d5ab670a313e6b666b68c631c0191107db2 |
-| Starfy 2 Eng v1.0.1 (16 MiB) | F68A1DD1 | 8e31db9254ee8ef8ae2144047c4eddf9334d6475 |
+| Starfy 2 Eng v1.0.2 (16 MiB) | 24CAAA74 | de9b263c47d6e20f4325fc0d044f2c6499d112cb |
 | Starfy 3 Eng v1.0.7 | 66DCCDA8 | 704b92b371e68e2e213f59f45fed41af9780772c |
 
 </details>
