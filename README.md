@@ -98,19 +98,19 @@ MD5: Starfy 1 `06ed08799b2f163076fe9fc0cfe65a4c`, STT v1.1 `43c29e64c16e26f3f0da
 
 | Patch file | SHA-256 | SHA1 |
 |---|---|---|
-| Starfy.1.Eng.v1.0.6.bps | d8f6af6dbbac721065784dd07ff3d98fdc114757d5d818bb58ddba2044463d07 | 86729b7b27e8f748e180dd7754d4d4eac9132aa1 |
-| Starfy.1.Eng.v1.0.6.STT.v1.1.base.bps | 44a20c56ea94bb913693d47163ad11b8f937ebc4292c8de2f25cf3d5959c8e5a | a33c3cb27a8e33e06dc214ff8bcdb09ea4383212 |
-| Starfy.2.Eng.v1.0.2.bps | 102dc5c024ff493614a0074aa9ccdb44505542008811649f4c5d2b58ca0d156f | 89122652fd1f23129692f136bb5899bfba2a8d20 |
-| Starfy.3.Eng.v1.0.7.bps | e6f90083a8ced5a5ae477700a41bcfc263e2d7370e4feb374bb86da6e5222cb6 | 729e69cfce039c2f37444864dce2bd46e8f531d5 |
-| Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps | 11e57bb0a0e3ccd3d4f00938ce420685c42704705af38b2b695c990a9c088df2 | 1c5ef5e4bb4e60eee4d0e7bb8a1be9d31d78ef8c |
+| Starfy.1.Eng.v1.0.6.bps | ab98f203477b821b67503896e3c02a646576d9439932da9a932fd51d8f62e354 | ddab88e7b625bfb3902bca3b5a21457a8828bb89 |
+| Starfy.1.Eng.v1.0.6.STT.v1.1.base.bps | 256e0bf7ab77e7b524a3cd84bda5af58a8e8d4b9f2a6a181e5e4abf871e9b798 | c93a258d4bb0db4b230dd497e2bcbb3a7973320a |
+| Starfy.2.Eng.v1.0.2.bps | 0d68536b04f14dced85b256a1e24d2db03bc7c608c23c892249fac0dae9a1f01 | 5e3d64df9c28b874c08c4c4771663f0046b6ff3b |
+| Starfy.3.Eng.v1.0.7.bps | 952bfd50e7266e4883058c72c0d848a2f7b7a37fd916c011b9e3ebd1b57d494b | c75b31f6f421bd59230a95671a4ab7f5543bc158 |
+| Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps | ad787a12816805a40f3a0a3a087feaa29ae8f333b7d6a8b1791e945fe6fe607d | 920821496a9d8b5951142d8d1e0b93f61c962ad3 |
 
 **Patched results**
 
 | Game | CRC32 | SHA1 |
 |---|---|---|
-| Starfy 1 Eng v1.0.6 | 5EDB330F | d6ee3d5ab670a313e6b666b68c631c0191107db2 |
-| Starfy 2 Eng v1.0.2 (16 MiB) | 24CAAA74 | de9b263c47d6e20f4325fc0d044f2c6499d112cb |
-| Starfy 3 Eng v1.0.7 | 66DCCDA8 | 704b92b371e68e2e213f59f45fed41af9780772c |
+| Starfy 1 Eng v1.0.6 | E72E4016 | a0e75d837abe1657a720dd5d8a96b4014e9d75df |
+| Starfy 2 Eng v1.0.2 (16 MiB) | 3373EB1A | ac7a0722e523ed1f4d232c71693b25081eb06d1b |
+| Starfy 3 Eng v1.0.7 | B687C9C9 | 5179ed147f381b35e11906ada969d2823e440470 |
 
 </details>
 
