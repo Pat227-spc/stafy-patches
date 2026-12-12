@@ -1,5 +1,5 @@
 ddab88e7b625bfb3902bca3b5a21457a8828bb89  Starfy.1.Eng.v1.0.6.bps
 c93a258d4bb0db4b230dd497e2bcbb3a7973320a  Starfy.1.Eng.v1.0.6.STT.v1.1.base.bps
 5e3d64df9c28b874c08c4c4771663f0046b6ff3b  Starfy.2.Eng.v1.0.2.bps
-c75b31f6f421bd59230a95671a4ab7f5543bc158  Starfy.3.Eng.v1.0.7.bps
-920821496a9d8b5951142d8d1e0b93f61c962ad3  Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps
+f0504b426728566d659508e1527933338ac81d99  Starfy.3.Eng.v1.0.7.bps
+dd1a9305f9e3c8f538f0d1dbbd20f283a0a6aa4a  Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps

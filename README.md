@@ -44,9 +44,9 @@ Every credit below links to the creator's original release and says where we got
 - **Luckylodeon98** – Starfy 2 graphics and VWF integration, World 5-3 fruit puzzle art and English clue chain. From [Luckylodeon98/Densetsu_no_Starfy_2_Translation_ENG](https://github.com/Luckylodeon98/Densetsu_no_Starfy_2_Translation_ENG) on GitHub (a fork of Megahog2014's project; we used commit `dbfd7cc`, dated 2026-10-15).
 - **RayCarrot** – the Starfy 2 VWF (variable-width font) code, "Starfy2 VWF Patch by RayCarrot with assistance from Normmatt". From [`asm/VWF/VWF.asm`](https://github.com/Megahog2014/Densetsu_no_Starfy_2_Translation_ENG/blob/main/asm/VWF/VWF.asm) in Megahog2014's Starfy 2 project (in its first upload, 2024-08-30). RayCarrot's GitHub: [github.com/RayCarrot](https://github.com/RayCarrot).
 - **Normmatt** – helped with the Starfy 2 VWF (see above), and did the original Starfy 1 VWF and text insertion work (2012 or earlier, per the [Starfy Wiki](https://starfywiki.org/wiki/Fan_translations_of_The_Legendary_Starfy_series)). Original Starfy 1 project: [Normmatt/Densetsu-no-Stafy-GBA-Translation](https://github.com/Normmatt/Densetsu-no-Stafy-GBA-Translation) on GitHub (2014-08-11 to 2019-02-14).
-- **taserak** – English pixel title logos for the Starfy 1, 2 and 3 title screens ([PR #6](https://github.com/Pat227-spc/stafy-patches/pull/6), [github.com/taserak](https://github.com/taserak), 2026).
+- **taserak** – English pixel title logos for the Starfy 1, 2 and 3 title screens ([PR #6](https://github.com/Pat227-spc/stafy-patches/pull/6) and the updated logos with a clearer "THE" in [PR #8](https://github.com/Pat227-spc/stafy-patches/pull/8), [github.com/taserak](https://github.com/taserak), 2026).
 - Earlier English Starfy 2 logo concept by **EASTWOOD2002** ([LaunchBox forums](https://forums.launchbox-app.com/topic/70667-more-cleaned-up-media/page/17/#comment-441299), 2023).
-- **Thanks:** Giantbomb64 for bug hunting: reported the World 2-1 crash in [issue #1](https://github.com/Pat227-spc/stafy-patches/issues/1) (2026-10-30). KaroNiko — SuperCard testing and white-screen reports (Starfy 2). u/ComicGamerDragon for suggesting the English Starfy 2 title logo. Thanks to the player who reported the post-game Treasure Perfect screen in [issue #7](https://github.com/Pat227-spc/stafy-patches/issues/7).
+- **Thanks:** Giantbomb64 for bug hunting: reported the World 2-1 crash in [issue #1](https://github.com/Pat227-spc/stafy-patches/issues/1) (2026-10-30). KaroNiko — SuperCard testing and white-screen reports (Starfy 2). u/ComicGamerDragon for suggesting the English Starfy 2 title logo. Thanks to the player who reported the post-game Treasure Perfect screen in [issue #7](https://github.com/Pat227-spc/stafy-patches/issues/7). [TDStrider](https://github.com/TDStrider) for bug hunting: reported the Starfy 3 Accessories menu showing wrong names in [issue #9](https://github.com/Pat227-spc/stafy-patches/issues/9) (2026-12-09).
 - More on the fan translations: [Starfy Wiki](https://www.starfywiki.org/wiki/Fan_translation)
 
 Tools: armips (Kingcom and contributors), Floating IPS (Alcaro and contributors), Atlas (Klarth), LZSS (CUE), Normmatt's VWF/text insertion tool, mGBA (endrift), NanoBoyAdvance (fleroviux), VisualBoyAdvance-M, Wine, Python, NumPy, SciPy and Pillow. Full contributor lists are in [stafy-source](https://github.com/Pat227-spc/stafy-source).
@@ -101,8 +101,8 @@ MD5: Starfy 1 `06ed08799b2f163076fe9fc0cfe65a4c`, STT v1.1 `43c29e64c16e26f3f0da
 | Starfy.1.Eng.v1.0.6.bps | ab98f203477b821b67503896e3c02a646576d9439932da9a932fd51d8f62e354 | ddab88e7b625bfb3902bca3b5a21457a8828bb89 |
 | Starfy.1.Eng.v1.0.6.STT.v1.1.base.bps | 256e0bf7ab77e7b524a3cd84bda5af58a8e8d4b9f2a6a181e5e4abf871e9b798 | c93a258d4bb0db4b230dd497e2bcbb3a7973320a |
 | Starfy.2.Eng.v1.0.2.bps | 0d68536b04f14dced85b256a1e24d2db03bc7c608c23c892249fac0dae9a1f01 | 5e3d64df9c28b874c08c4c4771663f0046b6ff3b |
-| Starfy.3.Eng.v1.0.7.bps | 952bfd50e7266e4883058c72c0d848a2f7b7a37fd916c011b9e3ebd1b57d494b | c75b31f6f421bd59230a95671a4ab7f5543bc158 |
-| Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps | ad787a12816805a40f3a0a3a087feaa29ae8f333b7d6a8b1791e945fe6fe607d | 920821496a9d8b5951142d8d1e0b93f61c962ad3 |
+| Starfy.3.Eng.v1.0.7.bps | 9abb126033b65340e27498ec5f5341e2bd860c2276c28cec71517280ab1b630d | f0504b426728566d659508e1527933338ac81d99 |
+| Starfy.3.Eng.v1.0.7.Dimedime.v1.0.base.bps | 347af1435886279a54a268ec3e8036f777e28d3d19987c6206eece54cd1a8d55 | dd1a9305f9e3c8f538f0d1dbbd20f283a0a6aa4a |
 
 **Patched results**
 
@@ -110,7 +110,7 @@ MD5: Starfy 1 `06ed08799b2f163076fe9fc0cfe65a4c`, STT v1.1 `43c29e64c16e26f3f0da
 |---|---|---|
 | Starfy 1 Eng v1.0.6 | E72E4016 | a0e75d837abe1657a720dd5d8a96b4014e9d75df |
 | Starfy 2 Eng v1.0.2 (16 MiB) | 3373EB1A | ac7a0722e523ed1f4d232c71693b25081eb06d1b |
-| Starfy 3 Eng v1.0.7 | B687C9C9 | 5179ed147f381b35e11906ada969d2823e440470 |
+| Starfy 3 Eng v1.0.7 | A1D8D0FC | 26e86b67bf773935afdb7b90ccaa2377f615cad4 |
 
 </details>
 
