@@ -29,6 +29,8 @@ BPS checks the base ROM, so if you pick the wrong one it will refuse to patch. S
 
 **Want to build on it?** Our source is open at [stafy-source](https://github.com/Pat227-spc/stafy-source), and we'd love to see forks, improvements, or new projects built on our work. Pull requests and forks are welcome; we just ask that you keep crediting the original translators.
 
+**Note on AI:** We use AI whenever and however possible to make life easier and move faster — mainly for coding, tooling, and checking text, alongside earlier fan translations and manual edits. That applies only to our own work; we can't speak for how any earlier translators or contributors made theirs.
+
 ## Credits
 
 All credit goes to the translators and hackers who came before us. This is simply an assembly of their work, including the translations we used. We have no desire to take credit for it.
